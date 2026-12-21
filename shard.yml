@@ -1,0 +1,10 @@
+name: ara3541
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Portrait Lighting Light Calculator — works the light for portrait frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3541, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3541:
+    main: src/main.cr
